@@ -71,8 +71,8 @@
     --v-accent: var(--hero-accent); --v-accent-ink: var(--hero-accent-ink);
     background: linear-gradient(to bottom, rgb(20 19 26 / .55), transparent);
     transition: background-color .3s var(--v-ease-out), box-shadow .3s var(--v-ease-out), color .3s var(--v-ease-out); }
-  .bar.is-scrolled { color: var(--v-ink); background: var(--v-canvas-85); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); box-shadow: 0 1px 0 var(--v-hair); }
-  .v-page .bar.is-scrolled { --v-accent: #24336e; --v-accent-ink: #f3efe6; }
+  .bar { color: var(--v-ink); background: var(--v-canvas-85); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); box-shadow: 0 1px 0 var(--v-hair); }
+  .v-page .bar { --v-accent: #24336e; --v-accent-ink: #f3efe6; }
   .bar__mark { font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-lg); letter-spacing: -.01em; text-decoration: none;
     display: inline-flex; align-items: center; gap: .5em; min-height: 44px; white-space: nowrap; }
   .bar__mark i { width: .9em; height: .9em; display: inline-block; position: relative; }
@@ -86,7 +86,7 @@
     .bar__right { gap: var(--v-2); }
     .bar__mark { font-size: var(--v-t-base); }
   }
-  @media (max-width: 860px) { .bar.is-scrolled { background: color-mix(in oklab, var(--v-canvas) 96%, transparent); } }
+  @media (max-width: 860px) { .bar { background: color-mix(in oklab, var(--v-canvas) 96%, transparent); } }
 
   /* ---- акт 1 · hero: игла в шве, бирка квитанции вторым планом ------------- */
   #top { --v-accent: var(--hero-accent); --v-accent-ink: var(--hero-accent-ink); }
@@ -561,7 +561,7 @@
             </div>
           </div>
           <footer class="foot">
-            <span>Ателье «Швейное ателье» · Мурманске</span>
+            <span>Ателье «Швейное ателье» · Мурманск</span>
             <span>Демонстрационный макет</span>
             <span class="foot__more"><a href="https://yandex.ru/maps/org/shveynoye_atelye/99771051999/gallery/">Фотографии из карточки на Яндекс Картах</a></span>
           </footer>
@@ -601,3 +601,4 @@
 </script>
 </body>
 </html>
+
